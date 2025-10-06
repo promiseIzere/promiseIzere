@@ -24,11 +24,6 @@ promise-ineza-izere-794286285"><img src="https://img.shields.io/badge/LinkedIn-0
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"/>
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prom004&layout=compact&theme=radical" alt="Top Languages" />
-</p>
 
 ## 🎯 Future Goals
 - Develop expertise in software architecture and design patterns
